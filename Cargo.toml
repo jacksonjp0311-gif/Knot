@@ -1,0 +1,15 @@
+[package]
+name = "knotted_runtime"
+version = "0.1.0"
+edition = "2021"
+description = "KNOT — local-first protected state machines using topological invariants (linking numbers and discrete holonomy) for persistent agent memory."
+license = "MIT OR Apache-2.0"
+authors = ["James Jackson <unifiedenergy11>"]
+
+[dependencies]
+
+[dev-dependencies]
+
+[[bin]]
+name = "demo"
+path = "src/bin/demo.rs"
